@@ -22,6 +22,7 @@ g10080 1 1 0 0
 g10078 0 1 1 1
 
 ## Output
+![](https://github.com/pradeepruperao/GenePAVimage/PAV.jpg)
 ![Gene PAV](https://github.com/pradeepruperao/GenePAVimage/PAV.jpg)
 PAV.jpg
 ## Usage
